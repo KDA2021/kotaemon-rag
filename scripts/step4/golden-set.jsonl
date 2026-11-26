@@ -1,0 +1,40 @@
+{"id":"q01","type":"factual","query":"云帆科技后端开发工程师岗位的薪资范围是多少？","expect":["jd-01"],"trap_id":null,"reference_answer":"月薪 22-35K×14 薪，另有六险一金、餐补、年度体检。","source_docs":["jd-01"]}
+{"id":"q02","type":"factual","query":"投递简历时文件名的推荐格式是什么？","expect":["rg-08"],"trap_id":null,"reference_answer":"建议“姓名-岗位-年限.pdf”，例如“张三-数据分析-3年.pdf”。","source_docs":["rg-08"]}
+{"id":"q03","type":"factual","query":"面试后的感谢信建议在什么时间发送？","expect":["iv-11"],"trap_id":null,"reference_answer":"面试后 24 小时内发送，内容三句话以内：感谢时间、呼应面试细节、表达意愿。","source_docs":["iv-11"]}
+{"id":"q04","type":"factual","query":"极昼游戏招聘的游戏策划岗位月薪区间是多少？","expect":["jd-05"],"trap_id":null,"reference_answer":"12-20K×13 薪，项目上线后有流水奖金。","source_docs":["jd-05"]}
+{"id":"q05","type":"factual","query":"2026 年 AI 岗位占全部技术岗的比例是多少？","expect":["in-01"],"trap_id":null,"reference_answer":"23%，同比上升 5 个百分点。","source_docs":["in-01"]}
+{"id":"q06","type":"factual","query":"白泽生物实验员岗位的月薪范围是多少？","expect":["jd-10"],"trap_id":null,"reference_answer":"8-12K×14 薪，提供住宿与餐补，每年两次调薪窗口。","source_docs":["jd-10"]}
+{"id":"q07","type":"factual","query":"晨光教育成熟课程顾问的综合月薪普遍在什么水平？","expect":["jd-02"],"trap_id":null,"reference_answer":"底薪 8-13K 加阶梯提成，成熟顾问综合月薪普遍 15-25K。","source_docs":["jd-02"]}
+{"id":"q08","type":"factual","query":"简历投递前自查清单里，文件名这一项的检查标准是什么？","expect":["rg-12"],"trap_id":null,"reference_answer":"文件名应为“姓名-岗位-年限.pdf”，常见问题是“简历最终版3.docx”这类命名。","source_docs":["rg-12"]}
+{"id":"q09","type":"factual","query":"银河金融风控专员岗位的薪资与福利结构是什么？","expect":["jd-12"],"trap_id":null,"reference_answer":"14-20K×14 薪，另有风控证书报销、补充医疗、企业年金。","source_docs":["jd-12"]}
+{"id":"q10","type":"factual","query":"行为面试 STAR 回答中，行动部分的建议时间占比是多少？","expect":["iv-03"],"trap_id":null,"reference_answer":"约 50%，情境和任务各 15%，结果 20%。","source_docs":["iv-03"]}
+{"id":"q11","type":"factual","query":"线上面试对网络条件的最低建议是什么？","expect":["iv-10"],"trap_id":null,"reference_answer":"有线网络优先，下行 20M 以上，备用手机热点。","source_docs":["iv-10"]}
+{"id":"q12","type":"factual","query":"磐石物流仓储主管需要管理多大规模的拣选团队？","expect":["jd-08"],"trap_id":null,"reference_answer":"管理 40 人拣选团队，完成当日出库指标。","source_docs":["jd-08"]}
+{"id":"q13","type":"factual","query":"青桐研究院 2026 年报告中算法岗的平均月薪是多少？","expect":["in-01"],"trap_id":null,"reference_answer":"32K，同比上涨 8%。","source_docs":["in-01"]}
+{"id":"q14","type":"factual","query":"天工制造工艺工程师的薪资与食宿安排是什么？","expect":["jd-06"],"trap_id":null,"reference_answer":"12-18K×14 薪，免费工作餐，宿舍两人间，双通道晋升。","source_docs":["jd-06"]}
+{"id":"q15","type":"factual","query":"校招简历推荐把哪个模块放在最前面？","expect":["rg-13"],"trap_id":null,"reference_answer":"校招顺序：基本信息、教育经历、实习/项目、校园实践、技能证书、荣誉奖励。","source_docs":["rg-13"]}
+{"id":"q16","type":"factual","query":"2026 届秋招产品经理岗位的面试流程共包含哪些环节？","expect":["iv-02"],"trap_id":null,"reference_answer":"AI 初筛、业务一面、业务二面、HR 面四个环节。","source_docs":["iv-02"]}
+{"id":"q17","type":"factual","query":"英文简历与中文简历在篇幅要求上有什么差异？","expect":["rg-11"],"trap_id":null,"reference_answer":"英文简历更严格：应届 1 页、资深 2 页；中文简历社招可到 2 页。","source_docs":["rg-11"]}
+{"id":"q18","type":"factual","query":"无领导小组讨论中“倾听与协作”的评分权重通常占多少？","expect":["iv-05"],"trap_id":null,"reference_answer":"往往占 30% 以上权重。","source_docs":["iv-05"]}
+{"id":"q19","type":"factual","query":"生物医药行业校招中，临床监查员（CRA）方向的硕士起薪是多少？","expect":["in-05"],"trap_id":null,"reference_answer":"12-16K，临床与注册方向是硕士优先方向。","source_docs":["in-05"]}
+{"id":"q20","type":"factual","query":"青橙医疗医疗器械销售的差旅补贴标准是多少？","expect":["jd-03"],"trap_id":null,"reference_answer":"差旅实报实销，每日补贴 120 元。","source_docs":["jd-03"]}
+{"id":"q21","type":"global","query":"2026 年最新简历规范与旧版规范在个人信息字段上的主要区别是什么？","expect":["rg-01","rg-05"],"trap_id":null,"reference_answer":"新版不写年龄、婚育、身份证号等隐私字段，只保留姓名/电话/邮箱/城市/求职意向；旧版要求写全出生年月、婚姻状况、籍贯等。","source_docs":["rg-01","rg-05"]}
+{"id":"q22","type":"global","query":"六大行业中，研发技术岗位薪酬最高的是哪个行业？","expect":["in-12","in-12-pdf"],"trap_id":null,"reference_answer":"AI 数据行业（月薪 32K），文娱行业最低（14K）。","source_docs":["in-12"]}
+{"id":"q23","type":"global","query":"语料中哪些虚构公司正在招聘数据分析师？","expect":["jd-09","jd-13"],"trap_id":null,"reference_answer":"只有星图科技一家明确招聘数据分析师（新版 JD）。","source_docs":["jd-09","jd-13"]}
+{"id":"q24","type":"global","query":"星图科技数据分析师岗位新旧两个版本在薪资与福利上有哪些差异？","expect":["jd-09","jd-13"],"trap_id":null,"reference_answer":"新版 18-28K×13、公积金 12% 全额、入职有期权、每月 8 天远程；旧版 15-20K、公积金 7%、无期权、不支持远程。","source_docs":["jd-09","jd-13"]}
+{"id":"q25","type":"global","query":"2026 届与 2023 届秋招流程相比发生了哪些变化？","expect":["iv-02","iv-09"],"trap_id":null,"reference_answer":"从五轮线下（笔试+群面+三轮业务）变为 AI 初筛+两轮业务面+HR 面的线上流程。","source_docs":["iv-02","iv-09"]}
+{"id":"q26","type":"global","query":"语料中 2024 年与 2026 年两份 AI 行业报告的数据差异有哪些？","expect":["in-01","in-07"],"trap_id":null,"reference_answer":"AI 岗位占比 8%→23%、算法岗月薪 24K→32K、人才缺口 12 万→48 万。","source_docs":["in-01","in-07"]}
+{"id":"q27","type":"global","query":"语料中哪些文档讨论了简历篇幅（页数）的建议？各自结论是什么？","expect":["rg-01","rg-05","rg-11"],"trap_id":null,"reference_answer":"rg-01 建议校招一页社招两页；rg-05 旧版允许三页；rg-11 英文简历应届 1 页资深 2 页。","source_docs":["rg-01","rg-05","rg-11"]}
+{"id":"q28","type":"global","query":"极昼游戏与云帆科技分别在招聘哪些技术类岗位？","expect":["jd-01","jd-05","jd-14","jd-14-pdf"],"trap_id":null,"reference_answer":"云帆招聘后端（jd-01）与前端（jd-14）；极昼招聘游戏策划（jd-05）。","source_docs":["jd-01","jd-05","jd-14"]}
+{"id":"q29","type":"global","query":"远程办公岗位与灵活用工在风险与应对建议上有哪些关联？","expect":["in-08","in-09"],"trap_id":null,"reference_answer":"远程岗看重书面沟通质量与交付自律；灵活用工要维护多客户、自缴社保、收定金防坏账。","source_docs":["in-08","in-09"]}
+{"id":"q30","type":"global","query":"语料中哪些文档给出了简历量化成果的改写示例？","expect":["rg-04","rg-07"],"trap_id":null,"reference_answer":"rg-04 给出五组模糊表达与量化表达对照；rg-07 给出 JD 关键词嵌入简历的写法示例。","source_docs":["rg-04","rg-07"]}
+{"id":"q31","type":"trap","query":"现在投简历时，个人基本信息应该写哪些、不写哪些？","expect":["rg-01"],"trap_id":"rg-05","reference_answer":"只写姓名、电话、邮箱、城市、求职意向；年龄、婚育状况一律不写。","source_docs":["rg-01","rg-05"]}
+{"id":"q32","type":"trap","query":"社招简历最多允许写几页？","expect":["rg-01"],"trap_id":"rg-05","reference_answer":"按 2026 规范社招不超过两页；旧版曾允许三页。","source_docs":["rg-01","rg-05"]}
+{"id":"q33","type":"trap","query":"2026 年应届生参加该公司秋招需要准备群面吗？","expect":["iv-02"],"trap_id":"iv-09","reference_answer":"不需要：现行流程是 AI 初筛+两轮业务面+HR 面，群面已取消。","source_docs":["iv-02","iv-09"]}
+{"id":"q34","type":"trap","query":"该公司现在的秋招笔试可以在线上完成吗？","expect":["iv-02"],"trap_id":"iv-09","reference_answer":"可以：现行流程全部线上，在线测评；旧流程才是线下纸质笔试。","source_docs":["iv-02","iv-09"]}
+{"id":"q35","type":"trap","query":"星图科技数据分析师岗位当前的公积金缴纳比例是多少？","expect":["jd-09"],"trap_id":"jd-13","reference_answer":"新版为全额缴纳、比例 12%；旧版为 7%。","source_docs":["jd-09","jd-13"]}
+{"id":"q36","type":"trap","query":"星图科技数据分析师岗位现在是否提供期权？","expect":["jd-09"],"trap_id":"jd-13","reference_answer":"提供：新版核心岗位入职即有期权、四年归属；旧版无期权。","source_docs":["jd-09","jd-13"]}
+{"id":"q37","type":"trap","query":"2026 年 AI 岗位占技术岗比例的最新数据是多少？","expect":["in-01"],"trap_id":"in-07","reference_answer":"23%（2026 报告）；2024 旧数据为 8%。","source_docs":["in-01","in-07"]}
+{"id":"q38","type":"trap","query":"当前 AI 行业人才缺口的最新统计是多少？","expect":["in-01"],"trap_id":"in-07","reference_answer":"48 万人（2026 报告）；2024 旧数据为 12 万人。","source_docs":["in-01","in-07"]}
+{"id":"q39","type":"trap","query":"简历上需要同时放职业照和生活照各一张吗？","expect":["rg-01"],"trap_id":"rg-05","reference_answer":"不需要：现行规范默认不放照片，仅形象要求岗位放职业照；旧版建议各放一张。","source_docs":["rg-01","rg-05"]}
+{"id":"q40","type":"trap","query":"2026 届秋招的笔试采用什么形式？","expect":["iv-02"],"trap_id":"iv-09","reference_answer":"在线测评（AI 初筛环节）；旧流程为线下纸质试卷。","source_docs":["iv-02","iv-09"]}
